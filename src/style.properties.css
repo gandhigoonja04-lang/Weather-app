@@ -1,0 +1,8 @@
+:root {
+    --blue-theme: #1a5673; /* Darker blue for better contrast */
+    --blue-theme-transparent: rgba(26, 86, 115, 0.5); /* Adjusted transparent blue */
+    --blue-theme-darker: #123949; /* Even darker blue for high contrast */
+    --white: #ffffff; /* Ensure true white for maximum contrast */
+    --orange: #ff8c00; /* Darker orange for better contrast */
+    --red: #b22222; /* Darker red for better contrast */
+}
